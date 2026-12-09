@@ -11,6 +11,29 @@ so this project serves as a good reference for other people to learn PCB design.
 
 Specifically swapped out TYPE-C 16PIN 2MD(073) for Kicad's stock USB_C_Receptacle_USB2.0_16P
 
+## Bill of materials
+
+[Download the BOM as a CSV](BaseBoard%20BOM.csv). Part links below point to LCSC; pricing is in USD. The shipping amount is an estimate for delivery to the USA and will vary by destination.
+
+| Ref | Qty | Value | Footprint | Part | Supplier link |
+| --- | ---: | --- | --- | --- | --- |
+| U2 | 1 | STM32F103T8U6, 64 KB flash | VFQFPN-36 (6x6) | ST STM32F103T8U6 | [LCSC C19671](https://www.lcsc.com/product-detail/C19671.html) |
+| U1 | 1 | 3.3 V LDO, 500 mA, 12 V max in | SOT-23-5 | Microchip MIC5219-3.3YM5-TR | [LCSC C29613](https://www.lcsc.com/product-detail/C29613.html) |
+| J1 | 1 | USB-C 16P, USB 2.0, SMD, right angle | SMD | SHOU HAN TYPE-C 16PIN 2MD(073) | [LCSC C2765186](https://www.lcsc.com/product-detail/C2765186.html) |
+| Y1 | 1 | 8 MHz, 12 pF load, +/-20 ppm | SMD3225-4P | HCI XC32M4-8.000-F12LJDT | [LCSC C2842191](https://www.lcsc.com/product-detail/C2842191.html) |
+| C1, C2, C7, C8 | 4 | 1 uF 50 V X5R | 0603 | Samsung Electro-Mechanics CL10A105KB8NNNC | [LCSC C15849](https://www.lcsc.com/product-detail/C15849.html) |
+| C3, C4, C5, C6, C11 | 5 | 100 nF 50 V X7R | 0603 | YAGEO CC0603KRX7R9BB104 | [LCSC C14663](https://www.lcsc.com/product-detail/C14663.html) |
+| C9, C10 | 2 | 15 pF 50 V C0G | 0603 | Samsung Electro-Mechanics CL10C150JB8NNNC | [LCSC C1644](https://www.lcsc.com/product-detail/C1644.html) |
+| R1, R2 | 2 | 5.1 kohm 1% | 0603 | UNI-ROYAL 0603WAF5101T5E | [LCSC C23186](https://www.lcsc.com/product-detail/C23186.html) |
+| R3 | 1 | 10 kohm 1% | 0603 | UNI-ROYAL 0603WAF1002T5E | [LCSC C25804](https://www.lcsc.com/product-detail/C25804.html) |
+| R4, R5, R6, R7 | 4 | 1 kohm 1% | 0603 | UNI-ROYAL 0603WAF1001T5E | [LCSC C21190](https://www.lcsc.com/product-detail/C21190.html) |
+| R8 | 1 | 1.5 kohm 1% | 0603 | UNI-ROYAL 0603WAF1501T5E | [LCSC C22843](https://www.lcsc.com/product-detail/C22843.html) |
+| D1, D2, D3, D4 | 4 | LED, red, water clear | 0603 | Hubei KENTO KT-0603R | [LCSC C2286](https://www.lcsc.com/product-detail/C2286.html) |
+| SW1, SW2, SW3, SW4 | 4 | Tactile SPST 160 gf, 2 mm high | SMD 4x3 mm | XUNPU TS-1088-AR02016 | [LCSC C720477](https://www.lcsc.com/product-detail/C720477.html) |
+| J2, J3, J4, J5 | 4 | Pin headers 2.54 mm: 1x6 x3, 1x4 x1 | THT | Not populated - no LCSC number | [Search 2.54 mm pin headers](https://www.lcsc.com/search?q=2.54mm%20pin%20header) |
+
+**Estimated costs for one board:** parts subtotal $5.5282; shipping $13.48; total $19.0082. [Shipping details](https://jlcpcb.com/shipping).
+
 This is the schematic (GPIO, MCU, USB-C, Switches, LEDs, etc.) :
 
 <img width="908" height="582" alt="Screenshot 2026-11-30 9 20 26 PM" src="https://github.com/user-attachments/assets/4415ca80-7ee0-4725-a2e5-54eb21e3875d" />
