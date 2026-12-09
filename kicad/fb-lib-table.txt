@@ -4,7 +4,7 @@
   (lib
     (name "easyeda2kicad")
     (type "KiCad")
-    (uri "${KIPRJMOD}/lib/easyeda2kicad.pretty")
+    (uri "${KIPRJMOD}/../easyeda-footprints/libs/easyeda2kicad.pretty")
     (options "")
     (descr "Custom EasyEDA footprints")
   )
