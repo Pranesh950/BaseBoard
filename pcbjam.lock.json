@@ -1,0 +1,247 @@
+{
+  "version": 1,
+  "generatedAt": "2026-12-09T02:33:49.742Z",
+  "projectId": "eb0d936b-9adb-4283-a79b-6cffa96f19b2",
+  "libs": [
+    {
+      "nickname": "Button_Switch_SMD",
+      "kinds": [
+        "footprint"
+      ],
+      "bundled": false,
+      "license": "cc-by-sa-4.0",
+      "libId": "c48ce626-ab7a-491c-82ef-c494b57c2144",
+      "type": "origin",
+      "revision": "sha256:9a0e40a246520a3c67579a27a0cf1485f7b8ba8394804437d7bb7dd057b11cb8",
+      "source": {
+        "provenance": "kicad-footprints",
+        "repoUrl": "https://gitlab.com/kicad/libraries/kicad-footprints",
+        "ref": "kicad-footprints@2c7f07017725b44b98f30849e1b83e29fed43718"
+      }
+    },
+    {
+      "nickname": "Capacitor_SMD",
+      "kinds": [
+        "footprint"
+      ],
+      "bundled": false,
+      "license": "cc-by-sa-4.0",
+      "libId": "73044078-94cc-4c25-94fd-a175652b4df0",
+      "type": "origin",
+      "revision": "sha256:085c2e5c50d374eea427d112668ec9197b215ca843fc3d097f612d10f47e0232",
+      "source": {
+        "provenance": "kicad-footprints",
+        "repoUrl": "https://gitlab.com/kicad/libraries/kicad-footprints",
+        "ref": "kicad-footprints@2c7f07017725b44b98f30849e1b83e29fed43718"
+      }
+    },
+    {
+      "nickname": "Connector",
+      "kinds": [
+        "symbol"
+      ],
+      "bundled": false,
+      "license": "cc-by-sa-4.0",
+      "libId": "302dbbf7-a2d3-41e9-9402-e0ff4f67d1c5",
+      "type": "origin",
+      "revision": "sha256:8160c2a80026e07af9bede64fbc023359e5344ef39271c4ee3c1479b403d2ea2",
+      "source": {
+        "provenance": "kicad-symbols",
+        "repoUrl": "https://gitlab.com/kicad/libraries/kicad-symbols",
+        "ref": "kicad-symbols@60d2dc9981920ee40eb5caa4dc01b23f713beca7"
+      }
+    },
+    {
+      "nickname": "Connector_Generic",
+      "kinds": [
+        "symbol"
+      ],
+      "bundled": false,
+      "license": "cc-by-sa-4.0",
+      "libId": "a9bf02ad-4896-4576-a1a2-1a0a13f7e274",
+      "type": "origin",
+      "revision": "sha256:7a96134515f651cc6ce72f91a7b97b2a59988af6646ecdee5217e14ccaa72379",
+      "source": {
+        "provenance": "kicad-symbols",
+        "repoUrl": "https://gitlab.com/kicad/libraries/kicad-symbols",
+        "ref": "kicad-symbols@60d2dc9981920ee40eb5caa4dc01b23f713beca7"
+      }
+    },
+    {
+      "nickname": "Connector_PinHeader_2.54mm",
+      "kinds": [
+        "footprint"
+      ],
+      "bundled": false,
+      "license": "cc-by-sa-4.0",
+      "libId": "40b9c53d-5ca8-4bb2-bc3f-0035287a7bd0",
+      "type": "origin",
+      "revision": "sha256:9ab0332f24b12369c3e83bd09c4d2c94b05ec9b2aca08957dfee125b261647cb",
+      "source": {
+        "provenance": "kicad-footprints",
+        "repoUrl": "https://gitlab.com/kicad/libraries/kicad-footprints",
+        "ref": "kicad-footprints@2c7f07017725b44b98f30849e1b83e29fed43718"
+      }
+    },
+    {
+      "nickname": "Connector_USB",
+      "kinds": [
+        "footprint"
+      ],
+      "bundled": false,
+      "license": "cc-by-sa-4.0",
+      "libId": "13ab8719-1ef7-48cd-80e2-03d1cc4b0881",
+      "type": "origin",
+      "revision": "sha256:970857f10e19d6e7cc50f0471917fc851e990d3fce3317f19915bf025667ae3d",
+      "source": {
+        "provenance": "kicad-footprints",
+        "repoUrl": "https://gitlab.com/kicad/libraries/kicad-footprints",
+        "ref": "kicad-footprints@2c7f07017725b44b98f30849e1b83e29fed43718"
+      }
+    },
+    {
+      "nickname": "Crystal",
+      "kinds": [
+        "footprint"
+      ],
+      "bundled": false,
+      "license": "cc-by-sa-4.0",
+      "libId": "b70168dc-78ec-4140-a031-62cd3b3efa9c",
+      "type": "origin",
+      "revision": "sha256:7f8385dec57b41c31f28b347b7163f6be53030b87469d5beebbc0fd557641e7d",
+      "source": {
+        "provenance": "kicad-footprints",
+        "repoUrl": "https://gitlab.com/kicad/libraries/kicad-footprints",
+        "ref": "kicad-footprints@2c7f07017725b44b98f30849e1b83e29fed43718"
+      }
+    },
+    {
+      "nickname": "Device",
+      "kinds": [
+        "symbol"
+      ],
+      "bundled": false,
+      "license": "cc-by-sa-4.0",
+      "libId": "87eadc9d-a1bc-4b10-8ce4-5691803c4b63",
+      "type": "origin",
+      "revision": "sha256:437b3cf5b5fd15c82c4524c7b99d01ac8be4cc8a901f713fec99a8421a27523d",
+      "source": {
+        "provenance": "kicad-symbols",
+        "repoUrl": "https://gitlab.com/kicad/libraries/kicad-symbols",
+        "ref": "kicad-symbols@60d2dc9981920ee40eb5caa4dc01b23f713beca7"
+      }
+    },
+    {
+      "nickname": "LED_SMD",
+      "kinds": [
+        "footprint"
+      ],
+      "bundled": false,
+      "license": "cc-by-sa-4.0",
+      "libId": "c8f53031-320d-4f4c-b88e-d4c08d1233d9",
+      "type": "origin",
+      "revision": "sha256:e677fe37a4894eb39dfc85b4143c2a24e285dcee9e79f14ff3f401f1974f9572",
+      "source": {
+        "provenance": "kicad-footprints",
+        "repoUrl": "https://gitlab.com/kicad/libraries/kicad-footprints",
+        "ref": "kicad-footprints@2c7f07017725b44b98f30849e1b83e29fed43718"
+      }
+    },
+    {
+      "nickname": "MCU_ST_STM32F1",
+      "kinds": [
+        "symbol"
+      ],
+      "bundled": false,
+      "license": "cc-by-sa-4.0",
+      "libId": "2d3baea1-82ed-4438-842b-42ed13604902",
+      "type": "origin",
+      "revision": "sha256:05265527390775d4633ac4c1d8d5ecc1352a5fa2d99140269c705b777071e48f",
+      "source": {
+        "provenance": "kicad-symbols",
+        "repoUrl": "https://gitlab.com/kicad/libraries/kicad-symbols",
+        "ref": "kicad-symbols@60d2dc9981920ee40eb5caa4dc01b23f713beca7"
+      }
+    },
+    {
+      "nickname": "Package_DFN_QFN",
+      "kinds": [
+        "footprint"
+      ],
+      "bundled": false,
+      "license": "cc-by-sa-4.0",
+      "libId": "d56cbd78-259c-4351-8bf4-ffd056647b2d",
+      "type": "origin",
+      "revision": "sha256:1ac46d55c34095b76b825c9dee3d871d2593b8e59a063bf94d63cf0bb08daab9",
+      "source": {
+        "provenance": "kicad-footprints",
+        "repoUrl": "https://gitlab.com/kicad/libraries/kicad-footprints",
+        "ref": "kicad-footprints@2c7f07017725b44b98f30849e1b83e29fed43718"
+      }
+    },
+    {
+      "nickname": "Package_TO_SOT_SMD",
+      "kinds": [
+        "footprint"
+      ],
+      "bundled": false,
+      "license": "cc-by-sa-4.0",
+      "libId": "bfb02add-fcf1-481c-84d8-c95a91150778",
+      "type": "origin",
+      "revision": "sha256:b5d0a84b6cc1fc6cf77bd9d7227308e883d16488664c57ecb232240f557acc16",
+      "source": {
+        "provenance": "kicad-footprints",
+        "repoUrl": "https://gitlab.com/kicad/libraries/kicad-footprints",
+        "ref": "kicad-footprints@2c7f07017725b44b98f30849e1b83e29fed43718"
+      }
+    },
+    {
+      "nickname": "Resistor_SMD",
+      "kinds": [
+        "footprint"
+      ],
+      "bundled": false,
+      "license": "cc-by-sa-4.0",
+      "libId": "5b241fd2-afaf-4165-a12f-12359b10786b",
+      "type": "origin",
+      "revision": "sha256:827a7d079a33332067605c84b9a4884699892fa6c1ad89c9c3e1c181c10a6b02",
+      "source": {
+        "provenance": "kicad-footprints",
+        "repoUrl": "https://gitlab.com/kicad/libraries/kicad-footprints",
+        "ref": "kicad-footprints@2c7f07017725b44b98f30849e1b83e29fed43718"
+      }
+    },
+    {
+      "nickname": "Switch",
+      "kinds": [
+        "symbol"
+      ],
+      "bundled": false,
+      "license": "cc-by-sa-4.0",
+      "libId": "ad07b1aa-16c0-45df-97d5-e7a17c326d52",
+      "type": "origin",
+      "revision": "sha256:60e395f577ca4d1b842fb42d130b4396a819ae3beef26822d370465e3bba2643",
+      "source": {
+        "provenance": "kicad-symbols",
+        "repoUrl": "https://gitlab.com/kicad/libraries/kicad-symbols",
+        "ref": "kicad-symbols@60d2dc9981920ee40eb5caa4dc01b23f713beca7"
+      }
+    },
+    {
+      "nickname": "power",
+      "kinds": [
+        "symbol"
+      ],
+      "bundled": false,
+      "license": "cc-by-sa-4.0",
+      "libId": "bd8fbb81-23de-4458-b583-487fbb32db67",
+      "type": "origin",
+      "revision": "sha256:68ad8f43093b9bf7da232b233b5012758dfadb95bb5e1b4b806572c1823f06ee",
+      "source": {
+        "provenance": "kicad-symbols",
+        "repoUrl": "https://gitlab.com/kicad/libraries/kicad-symbols",
+        "ref": "kicad-symbols@60d2dc9981920ee40eb5caa4dc01b23f713beca7"
+      }
+    }
+  ]
+}
