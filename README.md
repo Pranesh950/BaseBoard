@@ -7,4 +7,4 @@ I noticed that this guide is optimized as a basic dev board though, while I want
 The main use case I'm imagining is mass producing cool gadgets, its around $10 to manufacture and solder, so its cheap enough to put it into even the tiniest projects. To give a comparison the raspberry pi zero is $15 to $24, so this board can serve as a cheaper one for less demanding projects.
 
 This is the schematic (LEDs, Switches, USB-C, GPIO, MCU, etc.) :
-
+Images/Screenshot 2026-11-30 9.02.59 PM.png
