@@ -31,6 +31,7 @@ Specifically swapped out TYPE-C 16PIN 2MD(073) for Kicad's stock USB_C_Receptacl
 | D1, D2, D3, D4 | 4 | LED, red, water clear | 0603 | Hubei KENTO KT-0603R | [LCSC C2286](https://www.lcsc.com/product-detail/C2286.html) |
 | SW1, SW2, SW3, SW4 | 4 | Tactile SPST 160 gf, 2 mm high | SMD 4x3 mm | XUNPU TS-1088-AR02016 | [LCSC C720477](https://www.lcsc.com/product-detail/C720477.html) |
 | J2, J3, J4, J5 | 4 | Pin headers 2.54 mm: 1x6 x3, 1x4 x1 | THT | Not populated - no LCSC number | [Search 2.54 mm pin headers](https://www.lcsc.com/search?q=2.54mm%20pin%20header) |
+| PCB | 5 | 2 layer, 40x50 mm, 1.6 mm, green, OSP | PCB | JLCPCB PCB prototype (BaseBoard_gerbers_Y2) | [JLCPCB](https://jlcpcb.com/quote) |
 
 **Estimated costs for one board:** parts subtotal $5.5282; shipping $13.48; total $19.0082. [Shipping details](https://jlcpcb.com/shipping).
 
@@ -49,7 +50,4 @@ This is the 3d PCB render :
 
 <img width="1337" height="705" alt="Screenshot 2026-12-08 9 16 37 PM" src="https://github.com/user-attachments/assets/94358204-7ec6-4f4c-92f3-726bc7255617" />
 
-
-
-
-
+<img width="627" height="400" alt="JLCPCB cart" src="Images/jlcpcb-cart.png" />
