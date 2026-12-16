@@ -33,7 +33,7 @@ Specifically swapped out TYPE-C 16PIN 2MD(073) for Kicad's stock USB_C_Receptacl
 | J2, J3, J4, J5 | 4 | Pin headers 2.54 mm: 1x6 x3, 1x4 x1 | THT | Not populated - no LCSC number | [Search 2.54 mm pin headers](https://www.lcsc.com/search?q=2.54mm%20pin%20header) |
 | PCB | 5 | 2 layer, 40x50 mm, 1.6 mm, green, OSP | PCB | JLCPCB PCB prototype (BaseBoard_gerbers_Y2) | [JLCPCB](https://jlcpcb.com/quote) |
 
-**Estimated costs for one board:** parts subtotal $5.5282; shipping $13.48; total $19.0082. [Shipping details](https://jlcpcb.com/shipping).
+**Estimated costs:** parts subtotal $5.5282; PCB $4.00; shipping $13.48; total $23.0082. [Shipping details](https://jlcpcb.com/shipping).
 
 This is the schematic (GPIO, MCU, USB-C, Switches, LEDs, etc.) :
 
