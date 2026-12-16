@@ -13,7 +13,7 @@ R8,1,1.5 kohm 1%,0603,UNI-ROYAL 0603WAF1501T5E,C22843,0.0016,0.0016,https://www.
 "D1, D2, D3, D4",4,"LED, red, water clear",0603,Hubei KENTO KT-0603R,C2286,0.0078,0.0312,https://www.lcsc.com/product-detail/C2286.html
 "SW1, SW2, SW3, SW4",4,"Tactile SPST 160 gf, 2 mm high",SMD 4x3 mm,XUNPU TS-1088-AR02016,C720477,0.051,0.204,https://www.lcsc.com/product-detail/C720477.html
 "J2, J3, J4, J5",4,"Pin headers 2.54 mm: 1x6 x3, 1x4 x1",THT,Not populated - no LCSC number,,,,https://www.lcsc.com/search?q=2.54mm%20pin%20header
+PCB,5,"2 layer, 40x50 mm, 1.6 mm, green, OSP",PCB,JLCPCB PCB prototype (BaseBoard_gerbers_Y2),,0.80,4.00,https://jlcpcb.com/quote
 "Subtotal (parts, 1 board)",,,,,,,5.5282,
 Shipping,,"JLCPCB Global Standard Direct Line to USA, 8-10 days (estimate)",,,,,13.48,https://jlcpcb.com/shipping
-Total (parts + shipping),,,,,,,19.0082,
-PCB,5,"2 layer, 40x50 mm, 1.6 mm, green, OSP",PCB,JLCPCB PCB prototype (BaseBoard_gerbers_Y2),,0.80,4.00,https://jlcpcb.com/quote
+Total (parts + PCB + shipping),,,,,,,23.0082,
