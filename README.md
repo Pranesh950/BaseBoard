@@ -50,4 +50,4 @@ This is the 3d PCB render :
 
 <img width="1337" height="705" alt="Screenshot 2026-12-08 9 16 37 PM" src="https://github.com/user-attachments/assets/94358204-7ec6-4f4c-92f3-726bc7255617" />
 
-<img width="627" height="400" alt="JLCPCB cart" src="Images/jlcpcb-cart.png" />
+<img width="420" height="204" alt="JLCPCB cart" src="Images/jlcpcb-cart.png" />
