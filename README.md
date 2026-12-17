@@ -13,7 +13,7 @@ Specifically swapped out TYPE-C 16PIN 2MD(073) for Kicad's stock USB_C_Receptacl
 
 ## Bill of materials
 
-[Download the BOM as a CSV](BaseBoard%20BOM.csv). Part links point to LCSC. Prices are in USD and match the LCSC cart for 5 boards. LCSC sells some parts only in fixed packs, so the order quantity is larger than the board quantity.
+[Download the BOM as a CSV](BaseBoard%20BOM.csv). Part links point to LCSC. Prices are in USD and match the LCSC cart for 1 board. LCSC sells some parts only in fixed packs, so the order quantity is larger than the board quantity.
 
 | Ref | Qty (board) | Qty (order) | Value | Footprint | Part | Supplier link |
 | --- | ---: | ---: | --- | --- | --- | --- |
@@ -31,9 +31,9 @@ Specifically swapped out TYPE-C 16PIN 2MD(073) for Kicad's stock USB_C_Receptacl
 | D1, D2, D3, D4 | 4 | 100 | LED, red, water clear | 0603 | Hubei KENTO KT-0603R | [LCSC C2286](https://www.lcsc.com/product-detail/C2286.html) |
 | SW1, SW2, SW3, SW4 | 4 | 10 | Tactile SPST 160 gf, 2 mm high | SMD 4x3 mm | XUNPU TS-1088-AR02016 | [LCSC C720477](https://www.lcsc.com/product-detail/C720477.html) |
 | J2, J3, J4, J5 | 4 | - | Pin headers 2.54 mm: 1x6 x3, 1x4 x1 | THT | Not populated - no LCSC number | [Search 2.54 mm pin headers](https://www.lcsc.com/search?q=2.54mm%20pin%20header) |
-| PCB | 5 | 5 | 2 layer, 40x50 mm, 1.6 mm, green, OSP | PCB | JLCPCB PCB prototype (BaseBoard_gerbers_Y2) | [JLCPCB](https://jlcpcb.com/quote) |
+| PCB | 1 | 5 (min) | 2 layer, 40x50 mm, 1.6 mm, green, OSP | PCB | JLCPCB PCB prototype (BaseBoard_gerbers_Y2) | [JLCPCB](https://jlcpcb.com/quote) |
 
-**Cost for 5 boards (USD):**
+**Cost to build 1 board (USD):**
 
 | Item | Cost |
 | --- | ---: |
@@ -41,7 +41,7 @@ Specifically swapped out TYPE-C 16PIN 2MD(073) for Kicad's stock USB_C_Receptacl
 | LCSC shipping (Global Direct Standard Line, 10-18 days) | $10.01 |
 | LCSC handling fee | $3.00 |
 | **LCSC order total** | **$23.77** |
-| JLCPCB PCB, 5 boards | $4.00 |
+| JLCPCB PCB (minimum order 5 pcs) | $4.00 |
 | JLCPCB shipping | $13.48 |
 | **Total** | **$41.25** |
 
